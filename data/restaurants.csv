@@ -1,0 +1,301 @@
+restaurant_id,name,cuisine,city,rating,avg_prep_time
+1,"Ramachandran, Anne and Issac Kitchen",Fast Food,Chennai,4.1,40
+2,Dhillon LLC Bites,North Indian,Kolkata,4.0,35
+3,"Nadig, Atwal and Dora Dhaba",Desserts,Bengaluru,4.5,26
+4,Divan-Tata Dhaba,South Indian,Delhi,4.4,35
+5,Comar-Ray House,South Indian,Pune,4.5,19
+6,Verma-Aggarwal Dhaba,North Indian,Chennai,3.8,35
+7,Dass-Sengupta Bites,Chinese,Pune,4.0,20
+8,"Chatterjee, Bansal and Kamdar Kitchen",Chinese,Pune,4.5,29
+9,"Guha, Salvi and Ganesan Dhaba",North Indian,Delhi,3.3,21
+10,"Purohit, Kalita and Pall Dhaba",North Indian,Bengaluru,4.1,41
+11,Halder Ltd Dhaba,Healthy,Mumbai,4.5,21
+12,"Atwal, Prabhakar and Patla Dhaba",Biryani,Kolkata,4.5,42
+13,Mittal LLC Dhaba,Fast Food,Mumbai,4.6,28
+14,"Dash, Tata and Shah Bites",Desserts,Hyderabad,3.8,20
+15,Roy-Pandey Bites,Healthy,Bengaluru,4.8,31
+16,Sandhu-Virk Kitchen,Biryani,Pune,3.9,28
+17,Comar-Goda House,Chinese,Bengaluru,3.7,17
+18,Sangha-Prakash Dhaba,Fast Food,Bengaluru,4.0,37
+19,Gaba PLC Cafe,Desserts,Pune,4.0,29
+20,Raj-Mane Dhaba,North Indian,Chennai,4.9,23
+21,"Sarkar, Mander and Chaudhary Kitchen",North Indian,Pune,4.3,26
+22,Chawla Inc Kitchen,Chinese,Delhi,4.6,36
+23,"Babu, Sabharwal and Chawla Kitchen",Healthy,Delhi,3.3,39
+24,Chaudhry-Sawhney Dhaba,Fast Food,Hyderabad,4.8,16
+25,"Bali, Mann and Salvi Bites",Chinese,Bengaluru,3.8,39
+26,Kapoor Group House,South Indian,Delhi,4.1,27
+27,"Raj, Contractor and Hayre Dhaba",Fast Food,Delhi,4.8,15
+28,Dash-Panchal Bites,Chinese,Chennai,3.9,32
+29,Sachar-Randhawa Dhaba,South Indian,Kolkata,3.6,29
+30,Prasad and Sons House,Italian,Bengaluru,4.4,30
+31,"Mander, Loyal and Lalla Kitchen",Italian,Delhi,4.6,29
+32,Sachdeva-Khurana Bites,Chinese,Mumbai,4.6,45
+33,Sachdeva Inc Dhaba,Fast Food,Pune,3.3,32
+34,Bal and Sons Dhaba,Biryani,Kolkata,3.5,37
+35,Venkataraman-Nadkarni Dhaba,Chinese,Chennai,3.6,21
+36,Garde-Sani Cafe,Chinese,Kolkata,4.0,26
+37,Raman and Sons Bites,Fast Food,Kolkata,4.9,19
+38,"Ramaswamy, Behl and Sanghvi Kitchen",South Indian,Bengaluru,3.9,37
+39,Ramakrishnan Ltd House,Healthy,Hyderabad,4.5,41
+40,Rau LLC Cafe,South Indian,Bengaluru,4.3,29
+41,"Dutt, Sarkar and Kashyap House",Healthy,Bengaluru,3.4,41
+42,Date PLC Cafe,Chinese,Hyderabad,4.1,42
+43,Ramanathan Ltd Kitchen,North Indian,Chennai,3.5,20
+44,Dutt-Naidu Dhaba,Chinese,Pune,3.6,45
+45,Chander Inc Kitchen,Biryani,Bengaluru,3.5,45
+46,Sarkar Inc Cafe,Biryani,Pune,3.7,32
+47,"Dua, Bala and Brar House",South Indian,Pune,3.5,45
+48,"Raja, Bakshi and De Cafe",Chinese,Pune,4.3,43
+49,Parmar-Grover House,Fast Food,Mumbai,4.6,15
+50,Kapadia LLC Kitchen,South Indian,Pune,4.5,23
+51,Wason and Sons House,Italian,Hyderabad,4.3,15
+52,"Radhakrishnan, Lad and Behl House",Healthy,Bengaluru,4.3,24
+53,Butala-Dhawan Cafe,Healthy,Kolkata,4.6,27
+54,"Bajaj, Chauhan and Choudhry Bites",Biryani,Mumbai,4.4,20
+55,Das-Chhabra Bites,Healthy,Hyderabad,4.0,25
+56,Mandal LLC Dhaba,Chinese,Kolkata,4.4,38
+57,Chander Inc Bites,Fast Food,Delhi,4.5,31
+58,Pathak-Johal Dhaba,South Indian,Delhi,4.0,23
+59,Chaudhuri-Swaminathan Cafe,Healthy,Delhi,3.4,24
+60,Sachdev Inc House,Desserts,Hyderabad,3.6,42
+61,Bose-Kade Dhaba,Chinese,Chennai,4.4,21
+62,"Saini, Prashad and Murthy Bites",Chinese,Chennai,4.0,43
+63,"Seshadri, Dyal and Gole Bites",Biryani,Mumbai,3.4,27
+64,Anne-Gokhale Cafe,Healthy,Delhi,4.2,16
+65,"Balay, Dalal and Oza Dhaba",North Indian,Hyderabad,4.2,41
+66,Sule-Ahluwalia Dhaba,Healthy,Chennai,3.2,18
+67,Vig Ltd Cafe,Desserts,Bengaluru,4.4,39
+68,Dara-Hans Dhaba,Desserts,Mumbai,3.9,33
+69,"Balan, Wason and Bajaj Dhaba",Italian,Chennai,3.7,27
+70,"Vala, Dua and Kalita House",Healthy,Bengaluru,4.6,34
+71,Contractor-Kalla Cafe,South Indian,Mumbai,3.9,40
+72,Narang and Sons House,Fast Food,Bengaluru,4.5,21
+73,Chacko Ltd House,Desserts,Mumbai,3.3,19
+74,"Date, Loyal and Mahal Bites",Fast Food,Chennai,4.0,34
+75,Iyengar-Chanda Dhaba,Chinese,Chennai,3.7,27
+76,Menon-Sibal House,Biryani,Bengaluru,4.1,31
+77,"Tandon, Sarin and Vala House",Healthy,Bengaluru,4.0,15
+78,Hans-Krishna Dhaba,Fast Food,Pune,3.4,28
+79,Hora Ltd Kitchen,Biryani,Chennai,4.0,45
+80,"Mand, Ramaswamy and Chauhan Kitchen",Italian,Chennai,4.0,31
+81,"Muni, Gandhi and Jha Cafe",Desserts,Kolkata,4.4,16
+82,"Sura, Sant and Sehgal Cafe",South Indian,Mumbai,3.9,28
+83,Magar-Nagar Bites,Chinese,Pune,3.5,31
+84,"Chokshi, Rajagopal and Sanghvi Kitchen",Healthy,Pune,3.4,21
+85,Pandit LLC Bites,Fast Food,Chennai,3.8,45
+86,"Bhatt, Sengupta and Ganesh Bites",Chinese,Chennai,3.8,26
+87,Vaidya LLC House,Biryani,Hyderabad,3.5,22
+88,"Rout, Memon and Wali House",Biryani,Bengaluru,3.6,24
+89,Rao-Balan Cafe,Biryani,Pune,4.4,25
+90,Gole LLC Dhaba,Healthy,Chennai,4.8,40
+91,Grewal-Parmar Dhaba,Biryani,Mumbai,4.2,32
+92,Bora and Sons Bites,Desserts,Kolkata,3.8,39
+93,"Prabhu, Prabhu and Dhillon Dhaba",Chinese,Mumbai,3.7,37
+94,Das-Andra Dhaba,South Indian,Hyderabad,4.3,38
+95,Apte-Narasimhan Cafe,Healthy,Delhi,4.6,23
+96,Shroff PLC Cafe,Biryani,Mumbai,4.2,33
+97,Kaul-Bhatti Cafe,Italian,Mumbai,4.3,31
+98,Mander-Kala Cafe,Italian,Mumbai,3.4,25
+99,"Kalla, Chauhan and Mall Kitchen",Healthy,Pune,4.5,15
+100,"Borde, Sama and Saran Bites",Chinese,Pune,4.8,43
+101,Nagarajan-Hora Bites,Healthy,Pune,3.5,45
+102,Bawa Group Dhaba,Biryani,Bengaluru,4.3,44
+103,Batra-Maharaj House,South Indian,Delhi,4.1,38
+104,Dar-Dash Cafe,North Indian,Hyderabad,4.7,20
+105,Garg-Narain Bites,North Indian,Kolkata,4.0,44
+106,"Rajagopal, Khalsa and Bail Kitchen",Biryani,Mumbai,3.7,34
+107,Badami-Agrawal Dhaba,South Indian,Bengaluru,4.0,35
+108,Mane-Deep Cafe,Healthy,Kolkata,4.1,23
+109,Bansal-Walla Kitchen,Italian,Bengaluru,3.5,29
+110,"Baral, Nazareth and Babu Cafe",Biryani,Mumbai,4.5,40
+111,Singhal Inc House,Biryani,Pune,4.5,20
+112,Mitra-Maharaj Bites,Desserts,Chennai,3.8,27
+113,Pal-Ratta Cafe,South Indian,Delhi,4.0,44
+114,Munshi Group Kitchen,Italian,Bengaluru,3.9,29
+115,"Batta, Ramaswamy and Misra Dhaba",Biryani,Bengaluru,4.2,33
+116,"Sha, Tak and Dara Dhaba",North Indian,Pune,3.8,22
+117,Chauhan-Balakrishnan Kitchen,North Indian,Hyderabad,3.7,27
+118,Batta Inc Kitchen,Biryani,Pune,4.8,24
+119,Cheema LLC House,Fast Food,Delhi,3.6,19
+120,"Sarin, Kara and Garde Cafe",Healthy,Hyderabad,4.5,34
+121,Halder Ltd Bites,Fast Food,Pune,4.1,30
+122,Yogi-Ahluwalia Cafe,Italian,Pune,4.5,42
+123,"Ben, Lad and Bassi House",South Indian,Hyderabad,4.1,26
+124,Bava LLC House,South Indian,Mumbai,3.3,32
+125,Lalla LLC House,Italian,Chennai,3.5,25
+126,"Raghavan, Madan and Garde Kitchen",Healthy,Pune,3.5,33
+127,Sharma Inc Kitchen,Healthy,Chennai,4.0,16
+128,Nagar and Sons Cafe,Healthy,Chennai,3.9,33
+129,"Sachdev, Sekhon and Das House",North Indian,Hyderabad,4.3,24
+130,"Wable, Khosla and Sridhar Bites",North Indian,Bengaluru,4.6,38
+131,"Suri, Mand and Nagy House",Italian,Mumbai,3.3,26
+132,"Subramanian, Kara and Chanda House",South Indian,Mumbai,4.8,17
+133,Minhas-Butala Kitchen,Healthy,Bengaluru,3.9,39
+134,Kibe-Jha Bites,Chinese,Bengaluru,4.9,27
+135,"Brahmbhatt, Borde and Talwar Bites",Healthy,Hyderabad,3.3,45
+136,Kala Inc Dhaba,Chinese,Mumbai,3.5,32
+137,"Kalita, Sidhu and Rajan House",Desserts,Delhi,4.4,22
+138,Sura Inc Kitchen,North Indian,Bengaluru,4.0,38
+139,Joshi-Wable House,Desserts,Hyderabad,4.6,22
+140,"Munshi, Muni and Setty Dhaba",Healthy,Delhi,3.7,44
+141,"Dube, Thaman and Cherian Kitchen",South Indian,Kolkata,4.3,34
+142,Kanda LLC Cafe,North Indian,Delhi,3.3,34
+143,Sethi-Varghese Bites,North Indian,Chennai,4.3,42
+144,Ratta and Sons Cafe,North Indian,Pune,3.3,29
+145,Mall Group House,Italian,Delhi,4.5,39
+146,Mohanty PLC Cafe,North Indian,Chennai,4.9,22
+147,"Chaudry, Din and Shenoy House",Fast Food,Chennai,4.5,41
+148,Choudhary and Sons Cafe,Fast Food,Bengaluru,4.7,36
+149,Sharma and Sons Bites,Italian,Bengaluru,3.7,32
+150,Balakrishnan-Soni Bites,Chinese,Chennai,4.0,26
+151,"Wali, Sethi and Pandey House",Desserts,Bengaluru,4.4,28
+152,Dani-Chad Dhaba,Chinese,Hyderabad,3.5,32
+153,Sankar-Kala Cafe,Healthy,Kolkata,3.6,42
+154,Ranganathan PLC Bites,Chinese,Mumbai,4.2,45
+155,Trivedi-Nath House,Desserts,Chennai,3.4,22
+156,Sastry LLC Cafe,Biryani,Bengaluru,4.3,44
+157,Chaudhari-Bawa Dhaba,Healthy,Mumbai,4.1,41
+158,"Raja, Sami and Hari Kitchen",Italian,Bengaluru,3.8,34
+159,Gulati-Rau Kitchen,North Indian,Delhi,4.6,33
+160,Majumdar PLC Bites,Italian,Delhi,4.7,25
+161,"Tak, Venkataraman and Sant Kitchen",Biryani,Delhi,4.8,45
+162,Bedi Ltd Bites,South Indian,Delhi,4.4,37
+163,Choudhry and Sons Bites,Italian,Delhi,4.1,39
+164,Bera Inc Bites,Biryani,Hyderabad,4.1,26
+165,"Lata, Khare and Bhatti Dhaba",Biryani,Bengaluru,4.1,30
+166,"Chaudhuri, Majumdar and Kara Kitchen",Healthy,Kolkata,4.9,30
+167,"Ravel, Ramanathan and Ramaswamy Cafe",Fast Food,Bengaluru,3.7,16
+168,Kannan Ltd Cafe,Italian,Mumbai,3.6,44
+169,"Loyal, Tandon and Jha Dhaba",Desserts,Delhi,3.5,22
+170,Jani LLC House,Desserts,Kolkata,3.6,32
+171,"Mani, Mani and Aggarwal Dhaba",Fast Food,Kolkata,4.6,45
+172,Goyal PLC Bites,Healthy,Delhi,4.4,26
+173,"Sood, Mody and Khare Cafe",Chinese,Pune,4.1,20
+174,Murty Ltd House,North Indian,Mumbai,4.6,17
+175,Ganesan and Sons Kitchen,North Indian,Hyderabad,3.4,35
+176,Shah-Dhar Kitchen,Italian,Pune,3.5,21
+177,Som Group Dhaba,Healthy,Mumbai,4.3,36
+178,Bail-Goel Bites,Healthy,Mumbai,3.2,32
+179,Bose-Garde Kitchen,Desserts,Mumbai,4.1,23
+180,"Andra, Pandey and Som Kitchen",Biryani,Chennai,4.6,36
+181,"Agarwal, Suresh and Kota Cafe",Desserts,Mumbai,4.8,31
+182,Choudhary-Bath Cafe,Chinese,Delhi,4.3,23
+183,Mannan and Sons Dhaba,Fast Food,Kolkata,3.9,26
+184,"Thakur, Ganesh and Din Bites",Desserts,Chennai,3.6,37
+185,Chaudhry LLC Dhaba,Italian,Pune,4.6,17
+186,"Nayak, Sethi and Swaminathan Kitchen",North Indian,Hyderabad,3.8,32
+187,"Panchal, Kurian and Sur Kitchen",Healthy,Pune,3.2,20
+188,Patla-Shanker Bites,South Indian,Kolkata,3.9,40
+189,Pandit LLC House,Fast Food,Kolkata,4.9,43
+190,"Nath, Vasa and Sule Cafe",North Indian,Delhi,4.7,37
+191,Madan Ltd Dhaba,Healthy,Mumbai,4.8,36
+192,"Bail, Divan and Roy House",Biryani,Chennai,4.3,20
+193,Dhar LLC Kitchen,Fast Food,Delhi,4.2,39
+194,Balasubramanian-Konda Kitchen,Desserts,Bengaluru,3.5,22
+195,"Sankar, Parsa and Jhaveri House",Desserts,Bengaluru,3.9,38
+196,"Chakraborty, Hari and Purohit Kitchen",Chinese,Chennai,4.5,26
+197,"Chokshi, Mahal and Sengupta Kitchen",North Indian,Hyderabad,3.6,17
+198,"Gill, Lanka and Palla House",Fast Food,Kolkata,4.2,34
+199,Raman-Sahni Dhaba,Desserts,Mumbai,4.3,40
+200,More-Halder Bites,Healthy,Delhi,3.8,45
+201,Venkatesh Ltd Bites,Desserts,Delhi,4.4,36
+202,Das-Sant Kitchen,Desserts,Kolkata,4.3,40
+203,Palan-Mani Kitchen,Italian,Mumbai,3.7,27
+204,Anand Group Bites,Chinese,Bengaluru,3.8,17
+205,"Din, Shukla and Doctor Dhaba",North Indian,Hyderabad,3.8,23
+206,"Mann, Gaba and Mitter Cafe",South Indian,Mumbai,3.5,29
+207,Mani-Bhattacharyya Kitchen,Desserts,Mumbai,3.4,32
+208,Aurora-Setty House,South Indian,Chennai,4.5,42
+209,Kalla LLC Kitchen,Desserts,Bengaluru,3.9,39
+210,"Dasgupta, Bera and Suresh House",South Indian,Delhi,4.2,20
+211,Ahluwalia-Sani Cafe,Desserts,Delhi,3.7,23
+212,Acharya-Bedi Cafe,Healthy,Mumbai,3.5,23
+213,Devi-Palla Dhaba,Desserts,Hyderabad,4.5,26
+214,Thakkar-Dubey Cafe,Biryani,Pune,4.3,34
+215,Madan and Sons Bites,Italian,Mumbai,3.4,15
+216,"Hegde, Sankaran and Buch Dhaba",Desserts,Kolkata,4.3,40
+217,Kanda-Balay Bites,Fast Food,Bengaluru,3.9,41
+218,Pant-Kothari Dhaba,Chinese,Bengaluru,4.2,37
+219,"Raju, Sami and Rastogi Bites",Italian,Bengaluru,3.5,27
+220,Lal LLC Dhaba,Fast Food,Pune,4.4,30
+221,"Mukhopadhyay, Ghose and Sarin Dhaba",Italian,Hyderabad,3.7,40
+222,"Naidu, Dewan and Iyengar Dhaba",Desserts,Mumbai,4.8,21
+223,Deshmukh-Saha House,Chinese,Mumbai,4.8,29
+224,"Iyengar, Mitra and Mody Bites",Italian,Kolkata,3.7,37
+225,Mishra PLC Bites,South Indian,Pune,4.0,35
+226,"Shenoy, Goswami and Prashad Cafe",Biryani,Bengaluru,4.3,37
+227,Char-Devi Bites,Desserts,Mumbai,4.0,34
+228,"Sathe, Munshi and Thakur House",Healthy,Hyderabad,4.1,44
+229,"Parmar, Sidhu and Pandya House",Desserts,Mumbai,4.5,26
+230,Shukla-Salvi Kitchen,South Indian,Kolkata,3.6,36
+231,Shenoy-Bala Cafe,Fast Food,Pune,4.2,33
+232,"Bala, Sama and Chakrabarti Dhaba",Desserts,Kolkata,3.9,15
+233,Mittal and Sons Dhaba,South Indian,Delhi,4.1,31
+234,"Vala, Prakash and Datta Bites",Italian,Bengaluru,3.9,39
+235,"Memon, Bera and Ramaswamy Dhaba",Chinese,Mumbai,4.0,24
+236,Rau Ltd Kitchen,Desserts,Mumbai,4.6,38
+237,Shere PLC Dhaba,Chinese,Bengaluru,3.8,40
+238,Bhagat-Chad House,Italian,Hyderabad,3.8,18
+239,Madan Ltd Bites,Healthy,Bengaluru,3.3,16
+240,Nath PLC Kitchen,South Indian,Kolkata,3.8,18
+241,Mannan PLC Cafe,Chinese,Chennai,3.5,20
+242,Narula-Bhat House,Fast Food,Hyderabad,4.8,22
+243,Vaidya Ltd Cafe,Desserts,Delhi,4.3,28
+244,"Bera, Jayaraman and Varty Kitchen",Desserts,Pune,4.2,21
+245,Tandon and Sons House,Healthy,Hyderabad,3.9,37
+246,Dubey LLC Cafe,Italian,Bengaluru,4.5,40
+247,"Mukhopadhyay, Ahuja and Sundaram House",South Indian,Mumbai,4.6,32
+248,"Iyer, Contractor and Bhavsar Dhaba",Chinese,Bengaluru,3.5,18
+249,Dua PLC Bites,Biryani,Chennai,4.8,25
+250,Venkatesh Inc House,Desserts,Hyderabad,4.2,26
+251,Jayaraman Inc Bites,Fast Food,Chennai,3.5,36
+252,Bakshi-Tiwari House,Biryani,Chennai,3.3,19
+253,Raman-Bhakta Kitchen,Fast Food,Delhi,3.7,20
+254,Mital Group Cafe,Fast Food,Chennai,3.9,34
+255,Gour-Keer House,Chinese,Hyderabad,3.9,30
+256,"Lad, Sarna and Dasgupta House",Chinese,Delhi,4.0,19
+257,Dhingra-Bains Dhaba,Chinese,Kolkata,4.0,16
+258,Dhar Ltd Kitchen,Fast Food,Hyderabad,3.4,41
+259,"Khosla, Garde and Vaidya House",Desserts,Chennai,4.3,28
+260,"Iyer, Soni and Srinivasan Bites",Healthy,Pune,4.6,30
+261,Mann-Chaudhry Kitchen,Chinese,Chennai,3.3,39
+262,"Tailor, Pillai and Maharaj Dhaba",Italian,Mumbai,3.7,32
+263,Raju-Chhabra Cafe,Biryani,Kolkata,4.0,38
+264,Saha-Sandal House,Healthy,Chennai,3.4,18
+265,Bala LLC House,Biryani,Kolkata,4.9,32
+266,Dara-Ramachandran Bites,North Indian,Chennai,3.6,28
+267,Mitter Inc Cafe,South Indian,Bengaluru,4.7,16
+268,"Saxena, Basak and Pant Dhaba",Healthy,Bengaluru,4.7,17
+269,Sidhu Ltd Kitchen,Healthy,Kolkata,4.6,21
+270,Malhotra-Andra House,Fast Food,Pune,3.9,34
+271,Parmar PLC Cafe,Chinese,Kolkata,3.6,16
+272,"Kade, Palla and Vohra House",Fast Food,Bengaluru,4.2,20
+273,Varghese-Bhatnagar Dhaba,Fast Food,Bengaluru,4.2,45
+274,Doshi LLC Cafe,South Indian,Kolkata,4.5,44
+275,"Nori, Sharaf and Dey Dhaba",North Indian,Kolkata,4.3,37
+276,Mitter-Ramesh Cafe,Chinese,Delhi,4.4,41
+277,Sule Group Bites,Italian,Hyderabad,3.4,35
+278,Gole-Tripathi Bites,Biryani,Hyderabad,4.0,35
+279,"Vora, Lad and Dayal Bites",South Indian,Chennai,4.5,37
+280,"Naik, Pall and Raval Bites",Fast Food,Hyderabad,3.8,15
+281,Bath Inc Bites,South Indian,Pune,4.3,26
+282,"Dutt, Kata and Char House",South Indian,Hyderabad,3.6,28
+283,"Cherian, Tata and Soni Bites",Italian,Bengaluru,3.7,24
+284,Kata-Khalsa House,Fast Food,Chennai,3.4,42
+285,Ghosh Ltd Dhaba,Healthy,Pune,4.5,16
+286,Salvi-Bhatt Bites,South Indian,Mumbai,3.4,42
+287,Krishna Inc Bites,Chinese,Hyderabad,3.2,45
+288,Bora Group Cafe,Desserts,Pune,4.7,43
+289,Balan-Ghosh Cafe,Biryani,Kolkata,4.8,23
+290,Chokshi-Sengupta Dhaba,South Indian,Bengaluru,3.3,36
+291,Deol-Iyengar Kitchen,Chinese,Hyderabad,4.3,38
+292,Krishnan Group Bites,Italian,Pune,3.4,18
+293,Mangal-Kar Cafe,North Indian,Hyderabad,3.3,33
+294,Edwin Group House,Italian,Pune,4.0,15
+295,"Handa, Chadha and Bajwa Kitchen",Fast Food,Kolkata,3.9,19
+296,"Char, Jani and Bandi Kitchen",Healthy,Delhi,3.9,38
+297,Ahluwalia LLC Kitchen,South Indian,Bengaluru,3.8,24
+298,Bora-Oak Bites,Chinese,Kolkata,4.6,42
+299,Wable Group Cafe,Chinese,Mumbai,4.1,15
+300,Johal PLC Bites,Chinese,Bengaluru,4.4,35
